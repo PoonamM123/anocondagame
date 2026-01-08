@@ -10,7 +10,7 @@ body{
 }
 .poonam{
     display: grid;
-    height: 100vh;
+    height: 99%;
     grid-template-columns: repeat(auto-fit, minmax(45px,1fr));
     grid-template-rows: repeat(auto-fit, minmax(45px,1fr));
 }
