@@ -1,0 +1,30 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    background-color: rgb(21, 64, 101);
+    width: 100%;
+    height: 100vh;
+}
+.poonam{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(45px,1fr));
+    grid-template-rows: repeat(auto-fit, minmax(45px,1fr));
+}
+.box{
+    border: 1px solid black;
+    height: 45px;
+}
+.food{
+    background-color: white;
+}
+.snake{
+    background-color: black;
+    border-radius: 25%;
+}
+.snake-head{
+    background-color: rgb(167, 24, 29);
+    border-radius: 50%;
+}
